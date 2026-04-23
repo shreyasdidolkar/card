@@ -22,13 +22,10 @@ function Card({ student }) {
 const styles = {
   card: {
     width: "250px",
-  border: "1px solid #ddd",
-  borderRadius: "10px",
-  padding: "15px",
-  textAlign: "center",
-  display: "flex",
-  flexDirection: "column",   
-  gap: "8px"
+    border: "1px solid #ddd",
+    borderRadius: "10px",
+    padding: "15px",
+    textAlign: "center",
   },
 
   image: {
@@ -37,9 +34,11 @@ const styles = {
     objectFit: "contain",
     backgroundColor: "#f0f0f0",
   },
+
   info: {
     marginTop: "10px",
   },
+
   badge: {
     display: "inline-block",
     marginTop: "10px",
@@ -52,4 +51,3 @@ const styles = {
 };
 
 export default Card;
-
