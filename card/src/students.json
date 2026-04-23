@@ -1,0 +1,31 @@
+[
+  {
+    "id": 11,
+    "name": "Aarav Kulkarni",
+    "age": 20,
+    "course": "Computer Science",
+    "image": "student1.png"
+  },
+  {
+    "id": 12,
+    "name": "Om Gupta",
+    "age": 22,
+    "course": "Information Technology",
+    "image": "student2.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Rohan Mishra",
+    "age": 21,
+    "course": "Data Science",
+    "image": "student3.png"
+  },
+  {
+    "id": 14,
+    "name": "Karan Joshi",
+    "age": 23,
+    "course": "Artificial Intelligence",
+    "image": "student4.png"
+  }
+]
+
